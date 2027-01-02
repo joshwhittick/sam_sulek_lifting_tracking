@@ -14,3 +14,7 @@ __pycache__/
 video_data_final.backup.json
 video_data_final.regenerated.json
 reparse_diff.md
+
+# Credentials and local virtualenv: never commit
+auth/
+.venv/
